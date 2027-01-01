@@ -1,0 +1,14 @@
+# Backups and boot images contain Tely's software and your unit's private data
+tely-backups/
+*.img
+data-app/
+
+# Your own photos, recordings and reports
+*.h264
+*.mp4
+tely-mic*.wav
+Tely-*.txt
+Tely-*.log
+
+__pycache__/
+.DS_Store

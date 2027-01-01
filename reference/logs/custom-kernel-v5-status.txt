@@ -1,0 +1,1316 @@
+=== Kernel ===
+3.4.0-g40c971be
+=== Boot complete, uptime ===
+1
+55.32 108.10
+=== CPU masks: possible, present, online ===
+0-3
+0-3
+0
+=== Per-CPU counters ===
+cpu  1173 89 1933 10730 761 0 16 0 0 0
+cpu0 248 23 718 3925 287 0 16 0 0 0
+cpu1 195 34 368 2429 205 0 0 0 0 0
+cpu2 295 11 525 2237 84 0 0 0 0 0
+cpu3 435 21 322 2139 185 0 0 0 0 0
+=== CPU0: governor, current kHz, maximum kHz ===
+performance
+1728000
+/system/bin/sh: cat: scaling_max_freq: Permission denied
+=== USB state and framebuffer IDs ===
+diag,serial_smd,serial_tty,rmnet_bam,mass_storage,adb
+0 msmfb44_70001
+1 msmfb44_a0001
+=== Android services ===
+thermald:
+running
+thermal-engine:
+
+mpdecision:
+running
+=== Kernel thermal polling and core control ===
+N
+1
+=== Sensor types, modes and raw values where available ===
+/sys/class/thermal/thermal_zone0
+tsens_tz_sensor0
+mode=enabled
+46
+/sys/class/thermal/thermal_zone1
+tsens_tz_sensor1
+mode=disabled
+/sys/class/thermal/thermal_zone10
+tsens_tz_sensor10
+mode=disabled
+/sys/class/thermal/thermal_zone11
+pm8921_tz
+mode=disabled
+/sys/class/thermal/thermal_zone12
+pm8821_tz
+mode=disabled
+/sys/class/thermal/thermal_zone2
+tsens_tz_sensor2
+mode=disabled
+/sys/class/thermal/thermal_zone3
+tsens_tz_sensor3
+mode=disabled
+/sys/class/thermal/thermal_zone4
+tsens_tz_sensor4
+mode=disabled
+/sys/class/thermal/thermal_zone5
+tsens_tz_sensor5
+mode=disabled
+/sys/class/thermal/thermal_zone6
+tsens_tz_sensor6
+mode=disabled
+/sys/class/thermal/thermal_zone7
+tsens_tz_sensor7
+mode=disabled
+/sys/class/thermal/thermal_zone8
+tsens_tz_sensor8
+mode=disabled
+/sys/class/thermal/thermal_zone9
+tsens_tz_sensor9
+mode=disabled
+=== Online after snapshot ===
+0-2
+=== Device platform ===
+ro.board.platform:
+msm8960
+ro.hardware:
+qcom
+ro.product.device:
+msm8960
+=== Thermal profiles present on disk, not proof of active selection ===
+=== /system/etc/thermald-8064.conf ===
+sampling         5000
+
+[pa_therm0]
+sampling         5000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor0]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor1]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor2]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor3]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor4]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor5]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor6]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor7]
+sampling         1000
+thresholds       70      90      95      100     105     110     115     120
+thresholds_clr   67      85      90      95      100     105     110     115
+actions          cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  shutdown
+action_info      1728000+0    1188000+0    810000+1     648000+1     540000+2     487000+2     384000+3     5000
+
+[tsens_tz_sensor8]
+sampling         1000
+thresholds       70      90      95      100     105     110     115     120
+thresholds_clr   67      85      90      95      100     105     110     115
+actions          cpu     cpu     cpu     cpu     cpu     cpu     cpu     shutdown
+action_info      1728000 1188000 810000  648000  540000  487000  384000  5000
+
+[tsens_tz_sensor9]
+sampling         1000
+thresholds       70      90      95      100     105     110     115     120
+thresholds_clr   67      85      90      95      100     105     110     115
+actions          cpu     cpu     cpu     cpu     cpu     cpu     cpu     shutdown
+action_info      1728000 1188000 810000  648000  540000  487000  384000  5000
+
+[tsens_tz_sensor10]
+sampling         1000
+thresholds       70      90      95      100     105     110     115     120
+thresholds_clr   67      85      90      95      100     105     110     115
+actions          cpu     cpu     cpu     cpu     cpu     cpu     cpu     shutdown
+action_info      1728000 1188000 810000  648000  540000  487000  384000  5000
+
+[pm8821_tz]
+thresholds       107
+thresholds_clr   103
+actions          cpu
+action_info      918000
+
+=== /system/etc/thermald-8064ab.conf ===
+sampling         5000
+
+[pa_therm0]
+sampling         5000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor0]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor1]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor2]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor3]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor4]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor5]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor6]
+sampling         1000
+thresholds       70
+thresholds_clr   67
+actions          none
+action_info      0
+
+[tsens_tz_sensor7]
+sampling         1000
+thresholds       70       85       90       95       100     105     110     120
+thresholds_clr   67       80       85       90       95      100     105     115
+actions          cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  shutdown
+action_info      1890000+0    1674000+0    1350000+1    1026000+1    810000+2     594000+2     384000+3     5000
+
+[tsens_tz_sensor8]
+sampling         1000
+thresholds       70       85       90       95       100     105     110     120
+thresholds_clr   67       80       85       90       95      100     105     115
+actions          cpu      cpu      cpu      cpu      cpu     cpu     cpu     shutdown
+action_info      1890000  1674000  1350000  1026000  810000  594000  384000  5000
+
+[tsens_tz_sensor9]
+sampling         1000
+thresholds       70       85       90       95       100     105     110     120
+thresholds_clr   67       80       85       90       95      100     105     115
+actions          cpu      cpu      cpu      cpu      cpu     cpu     cpu     shutdown
+action_info      1890000  1674000  1350000  1026000  810000  594000  384000  5000
+
+[tsens_tz_sensor10]
+sampling         1000
+thresholds       70       85       90       95       100     105     110     120
+thresholds_clr   67       80       85       90       95      100     105     115
+actions          cpu      cpu      cpu      cpu      cpu     cpu     cpu     shutdown
+action_info      1890000  1674000  1350000  1026000  810000  594000  384000  5000
+
+[pm8821_tz]
+thresholds       107
+thresholds_clr   103
+actions          cpu
+action_info      918000
+
+=== /system/etc/thermal-engine-8064.conf ===
+sampling         5000
+
+[CPU0_MONITOR]
+algo_type        monitor
+sensor           cpu0
+sampling         1000
+thresholds       90000   100000  110000  115000  120000
+thresholds_clr   85000   95000   105000  110000  115000
+actions          battery battery battery battery shutdown
+action_info      0       1       2       3       5000
+
+[CPU1_MONITOR]
+algo_type        monitor
+sensor           cpu1
+sampling         1000
+thresholds       120000
+thresholds_clr   115000
+actions          shutdown
+action_info      5000
+
+[CPU2_MONITOR]
+algo_type        monitor
+sensor           cpu2
+sampling         1000
+thresholds       120000
+thresholds_clr   115000
+actions          shutdown
+action_info      5000
+
+[CPU3_MONITOR]
+algo_type        monitor
+sensor           cpu3
+sampling         1000
+thresholds       120000
+thresholds_clr   115000
+actions          shutdown
+action_info      5000
+
+=== /system/etc/thermal-engine-8064ab.conf ===
+sampling         5000
+
+[CPU0_MONITOR]
+algo_type        monitor
+sensor           cpu0
+sampling         1000
+thresholds       70000    85000    90000    95000    100000  105000  110000  120000
+thresholds_clr   67000    80000    85000    90000    95000   100000  105000  115000
+actions          cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  cpu+battery  shutdown
+action_info      1890000+0    1674000+0    1350000+1    1026000+1    810000+2     594000+2     384000+3     5000
+
+[CPU1_MONITOR]
+algo_type        monitor
+sensor           cpu1
+sampling         1000
+thresholds       70000    85000    90000    95000    100000  105000  110000  120000
+thresholds_clr   67000    80000    85000    90000    95000   100000  105000  115000
+actions          cpu      cpu      cpu      cpu      cpu     cpu     cpu     shutdown
+action_info      1890000  1674000  1350000  1026000  810000  594000  384000  5000
+
+[CPU2_MONITOR]
+algo_type        monitor
+sensor           cpu2
+sampling         1000
+thresholds       70000    85000    90000    95000    100000  105000  110000  120000
+thresholds_clr   67000    80000    85000    90000    95000   100000  105000  115000
+actions          cpu      cpu      cpu      cpu      cpu     cpu     cpu     shutdown
+action_info      1890000  1674000  1350000  1026000  810000  594000  384000  5000
+
+[CPU3_MONITOR]
+algo_type        monitor
+sensor           cpu3
+sampling         1000
+thresholds       70000    85000    90000    95000    100000  105000  110000  120000
+thresholds_clr   67000    80000    85000    90000    95000   100000  105000  115000
+actions          cpu      cpu      cpu      cpu      cpu     cpu     cpu     shutdown
+action_info      1890000  1674000  1350000  1026000  810000  594000  384000  5000
+
+=== Thermal daemon startup messages if retained ===
+I/ThermalDaemon( 1477): Threshold 3 Action Info[0] : 648000.000000
+I/ThermalDaemon( 1477): Threshold 4 Action Info[0] : 540000.000000
+I/ThermalDaemon( 1477): Threshold 5 Action Info[0] : 487000.000000
+I/ThermalDaemon( 1477): Threshold 6 Action Info[0] : 384000.000000
+I/ThermalDaemon( 1477): Threshold 7 Action Info[0] : 5000.000000
+I/ThermalDaemon( 1477): Threshold 0 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 1 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 2 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 3 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 4 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 5 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 6 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 7 Action[0] : shutdown
+I/ThermalDaemon( 1477): Threshold 0 Action Info[0] : 1728000.000000
+I/ThermalDaemon( 1477): Threshold 1 Action Info[0] : 1188000.000000
+I/ThermalDaemon( 1477): Threshold 2 Action Info[0] : 810000.000000
+I/ThermalDaemon( 1477): Threshold 3 Action Info[0] : 648000.000000
+I/ThermalDaemon( 1477): Threshold 4 Action Info[0] : 540000.000000
+I/ThermalDaemon( 1477): Threshold 5 Action Info[0] : 487000.000000
+I/ThermalDaemon( 1477): Threshold 6 Action Info[0] : 384000.000000
+I/ThermalDaemon( 1477): Threshold 7 Action Info[0] : 5000.000000
+I/ThermalDaemon( 1477): Threshold 0 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 1 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 2 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 3 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 4 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 5 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 6 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 7 Action[0] : shutdown
+I/ThermalDaemon( 1477): Threshold 0 Action Info[0] : 1728000.000000
+I/ThermalDaemon( 1477): Threshold 1 Action Info[0] : 1188000.000000
+I/ThermalDaemon( 1477): Threshold 2 Action Info[0] : 810000.000000
+I/ThermalDaemon( 1477): Threshold 3 Action Info[0] : 648000.000000
+I/ThermalDaemon( 1477): Threshold 4 Action Info[0] : 540000.000000
+I/ThermalDaemon( 1477): Threshold 5 Action Info[0] : 487000.000000
+I/ThermalDaemon( 1477): Threshold 6 Action Info[0] : 384000.000000
+I/ThermalDaemon( 1477): Threshold 7 Action Info[0] : 5000.000000
+I/ThermalDaemon( 1477): Threshold 0 Action[0] : cpu
+I/ThermalDaemon( 1477): Threshold 0 Action Info[0] : 918000.000000
+I/ThermalDaemon( 1477): Number of cpus :4
+I/ThermalDaemon( 1477): Number of gpus :1
+I/ThermalDaemon( 1477): Sensor setup:[pa_therm0]
+I/ThermalDaemon( 1477): qmi: Instance id 34 for fusion TS
+E/ThermalDaemon( 1477): adc_sensors_setup: Error opening /sys/devices/platform/msm_ssbi.0/pm8921-core/pm8xxx-adc/pa_therm0
+I/ThermalDaemon( 1477): QMI TS sensor found for pa_therm0
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor0]
+I/ThermalDaemon( 1477): qmi: Instance id 34 for fusion TMD
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor1]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor2]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor3]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor4]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor5]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor6]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor7]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor8]
+I/ThermalDaemon( 1477): qmi: Instance id 53 for fusion TMD
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor9]
+I/ThermalDaemon( 1477): Sensor setup:[tsens_tz_sensor10]
+I/ThermalDaemon( 1477): Sensor setup:[pm8821_tz]
+I/ThermalDaemon( 1477): hotplug_ktm_disable_sync: write out 0
+=== GPIO 169 state if exposed by debugfs ===
+gpio-169 (sysfs       ) out        lo 0x05 0x18 0x2a 0x34 0x40 0x58
+=== Kernel log, including boot arguments when available ===
+[    0.000000] Booting Linux on physical CPU 0
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Linux version 3.4.0-g40c971be (user@space-sandbox) (gcc version 4.7 (GCC) ) #4 SMP PREEMPT Sun Dec 27 22:28:06 UTC 2026
+[    0.000000] CPU: ARMv7 Processor [511f06f0] revision 0 (ARMv7), cr=10c5387d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, PIPT instruction cache
+[    0.000000] Machine: QCT APQ8064 CDP
+[    0.000000] Truncating memory at 0x90000000 to fit in 32-bit physical address space
+[    0.000000] mem_map: contig_mem reserved with size 0x65000 in pool
+[    0.000000] cma: CMA: reserved 8 MiB at af800000
+[    0.000000] mem_map: fixed_low_area reserved at 0x9fe00000 with size 				0x200000
+[    0.000000] mem_map: fixed_high_area reserved at 0xa4800000 with size 				0x100000
+[    0.000000] cma: CMA: reserved 72 MiB at a0000000
+[    0.000000] mem_map: rtb reserved with size 0x100000 in pool
+[    0.000000] mem_map: cache_dump reserved with size 0x900000 in pool
+[    0.000000] memory pool 3 (start fe8ff000 size 1700000) initialized
+[    0.000000] cma: CMA: reserved 16 MiB at ae800000
+[    0.000000] Memory policy: ECC disabled, Data cache writealloc
+[    0.000000] socinfo_init: v7, id=109, ver=2.0, raw_id=1808, raw_ver=1808, hw_plat=1, hw_plat_ver=65536
+[    0.000000]  accessory_chip=0, hw_plat_subtype=0, pmic_model=18, pmic_die_revision=4
+[    0.000000] On node 0 totalpages: 505599
+[    0.000000]   Normal zone: 1751 pages used for memmap
+[    0.000000]   Normal zone: 0 pages reserved
+[    0.000000]   Normal zone: 185129 pages, LIFO batch:31
+[    0.000000]   HighMem zone: 2853 pages used for memmap
+[    0.000000]   HighMem zone: 315866 pages, LIFO batch:31
+[    0.000000] allocating 25100288 bytes at c2741000 (82941000 physical) for fb
+[    0.000000] PERCPU: Embedded 10 pages/cpu @c3f34000 s16704 r8192 d16064 u40960
+[    0.000000] pcpu-alloc: s16704 r8192 d16064 u40960 alloc=10*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 500995
+[    0.000000] Kernel command line: console=ttyHSL0,115200,n8 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 maxcpus=4 telylog=0 prim_display=hdmi_msm log_buf_len=1M androidboot.emmc=true androidboot.serialno=REDACTED androidboot.baseband=apq
+[    0.000000] log_buf_len: 1048576
+[    0.000000] early log buf free: 128633(98%)
+[    0.000000] PID hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes)
+[    0.000000] Memory: 140MB 58MB 4MB 7MB 254MB 72MB 1439MB = 1974MB total
+[    0.000000] Memory: 1858924k/1885548k available, 163472k reserved, 1274876K highmem
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     timers  : 0xfffef000 - 0xffff0000   (   4 kB)
+[    0.000000]     fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+[    0.000000]     vmalloc : 0xf0000000 - 0xff000000   ( 240 MB)
+[    0.000000]     lowmem  : 0xc0000000 - 0xef800000   ( 760 MB)
+[    0.000000]     pkmap   : 0xbfe00000 - 0xc0000000   (   2 MB)
+[    0.000000]     modules : 0xbf000000 - 0xbfe00000   (  14 MB)
+[    0.000000]       .text : 0xc0008000 - 0xc0db1780   (13990 kB)
+[    0.000000]       .init : 0xc0e00000 - 0xc0f2c140   (1201 kB)
+[    0.000000]       .data : 0xc0f2e000 - 0xc10c7648   (1638 kB)
+[    0.000000]        .bss : 0xc10c766c - 0xc1409a88   (3338 kB)
+[    0.000000] SLUB: Genslabs=11, HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] NR_IRQS:1177
+[    0.000000] kmemleak: Kernel memory leak detector disabled
+[    0.000000] sched_clock: 32 bits at 32kHz, resolution 30517ns, wraps every 131071999ms
+[    0.000000] Console: colour dummy device 80x30
+[    0.150238] Calibrating delay using timer specific routine.. 13.53 BogoMIPS (lpj=67675)
+[    0.150268] pid_max: default: 32768 minimum: 301
+[    0.150573] Security Framework initialized
+[    0.150634] SELinux:  Initializing.
+[    0.150726] SELinux:  Starting in permissive mode
+[    0.150909] Mount-cache hash table entries: 512
+[    0.153015] Initializing cgroup subsys debug
+[    0.153045] Initializing cgroup subsys cpuacct
+[    0.153045] Initializing cgroup subsys freezer
+[    0.153137] CPU: Testing write buffer coherency: ok
+[    0.153839] CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+[    0.153869] hw perfevents: enabled with ARMv7 Krait PMU driver, 5 counters available
+[    0.154052] Setting up static identity map for 0x80b2bc10 - 0x80b2bc98
+[    0.157470] CPU1: thread -1, cpu 1, socket 0, mpidr 80000001
+[    0.159698] CPU2: thread -1, cpu 2, socket 0, mpidr 80000002
+[    0.162170] CPU3: thread -1, cpu 3, socket 0, mpidr 80000003
+[    0.162597] Brought up 4 CPUs
+[    0.162597] SMP: Total of 4 processors activated (54.14 BogoMIPS).
+[    0.182159] dummy: 
+[    0.219604] NET: Registered protocol family 16
+[    0.242523] DMA: preallocated 1792 KiB pool for atomic coherent allocations
+[    0.242797] AXI: msm_bus_fabric_init_driver(): msm_bus_fabric_init_driver
+[    0.246002] meminfo_init: smem ram ptable found: ver: 0 len: 5
+[    0.246002] Found 1 memory banks grouped into 8 memory regions
+[    0.246368] gpiochip_add: registered GPIOs 0 to 151 on device: msmgpio
+[    0.247528] socinfo_init: v7, id=109, ver=2.0, raw_id=1808, raw_ver=1808, hw_plat=1, hw_plat_ver=65536
+[    0.247528]  accessory_chip=0, hw_plat_subtype=0, pmic_model=18, pmic_die_revision=4
+[    0.247589] msm_rpm_init: RPM firmware 3.0.16842936
+[    0.277923] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.277923] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.277954] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.277954] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.277984] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.277984] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.277984] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.278015] msm_rpm_get_status(): Status id 433 not defined for target
+[    0.308471] msm_gpiomux_install: write failure: -22
+[    0.308502] msm_gpiomux_install: write failure: -22
+[    0.310241] gpio_vreg_probe: id=202, name=ext_5v, gpio=202, gpio_label=ext_5v_en
+[    0.310791] gpio_vreg_probe: id=203, name=ext_mpp8, gpio=203, gpio_label=ext_mpp8_en
+[    0.311401] gpio_vreg_probe: id=77, name=ext_3p3v, gpio=77, gpio_label=ext_3p3v_en
+[    0.311737] pm8921_probe: PMIC revision 1: F4
+[    0.311767] pm8921_probe: PMIC revision 2: 06
+[    0.311767] pm8921_probe: PMIC version: PM8921 rev 3.0
+[    0.311798] pm8921_probe: PMIC Restart Reason: Triggered from CHG (usb charger insertion)
+[    0.313507] gpiochip_add: registered GPIOs 152 to 195 on device: pm-gpio
+[    0.314025] pm_gpio_probe: OK: base=152, ngpio=44
+[    0.314361] gpiochip_add: registered GPIOs 196 to 207 on device: pm8xxx-mpp
+[    0.314453] pm8xxx_mpp_probe: OK: base=196, ngpio=12
+[    0.318634] pm8821_probe: PMIC revision 1: PM8821 rev F3
+[    0.318664] pm8821_probe: PMIC revision 2: PM8821 rev 0B
+[    0.318664] pm8821_probe: PMIC version: PM8821 ver 2.1
+[    0.319549] gpiochip_add: registered GPIOs 208 to 211 on device: pm8xxx-mpp
+[    0.319580] pm8xxx_mpp_probe: OK: base=208, ngpio=4
+[    0.320648] gpio_vreg_probe: id=174, name=ext_ts_sw, gpio=174, gpio_label=ext_ts_sw_en
+[    0.322479] saw_probe: id=0, name=8921_s5
+[    0.322967] saw_probe: id=1, name=8921_s6
+[    0.323577] saw_probe: id=2, name=8821_s0
+[    0.324127] saw_probe: id=3, name=8821_s1
+[    0.342376] apq8064_cdp_init: gpio_request(PM8921_GPIO_PM_TO_SYS(43),"WLAN_RST#") returned 0
+[    0.342529] apq8064_cdp_init: gpio_export(PM8921_GPIO_PM_TO_SYS(43), true) returned 0
+[    0.342559] apq8064_cdp_init: gpio_direction_output(PM8921_GPIO_PM_TO_SYS(43), 0) returned 0
+[    0.343322] hw-breakpoint: found 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+[    0.343353] hw-breakpoint: maximum watchpoint size is 8 bytes.
+[    0.345458] ------------[ cut here ]------------
+[    0.345489] WARNING: at /tmp/k/msm/arch/arm/mach-msm/subsystem_restart.c:633 subsys_restart_init+0xf0/0x120()
+[    0.345520] Modules linked in:
+[    0.345550] [<c010c1a4>] (unwind_backtrace+0x0/0x11c) from [<c0182a10>] (warn_slowpath_common+0x4c/0x64)
+[    0.345581] [<c0182a10>] (warn_slowpath_common+0x4c/0x64) from [<c0182a40>] (warn_slowpath_null+0x18/0x1c)
+[    0.345611] [<c0182a40>] (warn_slowpath_null+0x18/0x1c) from [<c0e0cd5c>] (subsys_restart_init+0xf0/0x120)
+[    0.345642] [<c0e0cd5c>] (subsys_restart_init+0xf0/0x120) from [<c0100644>] (do_one_initcall+0x90/0x160)
+[    0.345703] [<c0100644>] (do_one_initcall+0x90/0x160) from [<c0e00cd4>] (kernel_init+0xec/0x1a8)
+[    0.345733] [<c0e00cd4>] (kernel_init+0xec/0x1a8) from [<c0106c6c>] (kernel_thread_exit+0x0/0x8)
+[    0.345764] ---[ end trace da227214a82491b7 ]---
+[    0.349822] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.349822] i2c i2c-4: Can't create device at 0x00
+[    0.349853] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.349853] i2c i2c-4: Can't create device at 0x00
+[    0.349884] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.349884] i2c i2c-4: Can't create device at 0x00
+[    0.349914] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.349914] i2c i2c-4: Can't create device at 0x00
+[    0.349945] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.349945] i2c i2c-4: Can't create device at 0x00
+[    0.349945] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.349975] i2c i2c-4: Can't create device at 0x00
+[    0.349975] i2c i2c-4: Invalid 7-bit I2C address 0x00
+[    0.350006] i2c i2c-4: Can't create device at 0x00
+[    0.351684] sps:BAM 0x12244000 enabled: ver:0x5, number of pipes:20
+[    0.351715] sps:BAM 0x12244000 is registered.
+[    0.352203] sps:sps is ready.
+[    0.401000] msm_pcie_setup: link initialized
+[    0.401428] PCI host bridge to bus 0000:00
+[    0.401458] pci_bus 0000:00: root bus resource [mem 0x10000000-0x17ffffff]
+[    0.401519] pci 0000:00:00.0: [17cb:0101] type 01 class 0xff0000
+[    0.401702] pci 0000:00:00.0: supports D1
+[    0.401733] pci 0000:00:00.0: PME# supported from D0 D1 D3hot
+[    0.401855] PCI: bus0: Fast back to back transfers disabled
+[    0.402038] pci 0000:01:00.0: [1969:1083] type 00 class 0x020000
+[    0.402099] pci 0000:01:00.0: reg 10: [mem 0x10000000-0x1003ffff 64bit]
+[    0.402160] pci 0000:01:00.0: reg 18: [io  0x0000-0x007f]
+[    0.402435] pci 0000:01:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[    0.402496] PCI: bus1: Fast back to back transfers disabled
+[    0.403259] pci 0000:00:00.0: BAR 8: assigned [mem 0x10000000-0x100fffff]
+[    0.403289] pci 0000:00:00.0: BAR 7: can't assign io (size 0x1000)
+[    0.403289] pci 0000:01:00.0: BAR 0: assigned [mem 0x10000000-0x1003ffff 64bit]
+[    0.403350] pci 0000:01:00.0: BAR 2: can't assign io (size 0x80)
+[    0.403350] pci 0000:00:00.0: PCI bridge to [bus 01-01]
+[    0.403381] pci 0000:00:00.0:   bridge window [mem 0x10000000-0x100fffff]
+[    0.403442] PCI: enabling device 0000:00:00.0 (0140 -> 0143)
+[    0.449615] bio: create slab <bio-0> at 0
+[    0.450561] vgaarb: loaded
+[    0.450866] ION heap vmalloc created
+[    0.450927] ION heap mm created at a0000000 with size 4800000
+[    0.450958] ION heap mm_fw created at 9fe00000 with size 1e0000
+[    0.451049] ION heap mfc created at a4800000 with size 42000
+[    0.451080] ION heap iommu created
+[    0.451141] ION heap qsecom created at fe908000 with size 780000
+[    0.451232] ION heap audio created at ff088000 with size 4cf000
+[    0.451263] ION heap adsp created at 0 with size 800000
+[    0.453033] pm8xxx_pwm_probe: OK
+[    0.453918] SCSI subsystem initialized
+[    0.454315] sps:BAM 0x28084000 enabled: ver:0x12, number of pipes:31
+[    0.454315] sps:BAM 0x28084000 is registered.
+[    0.457946] usbcore: registered new interface driver usbfs
+[    0.458099] usbcore: registered new interface driver hub
+[    0.458282] usbcore: registered new device driver usb
+[    0.458740] slimbus:1 laddr:0x0, EAPC:0x1:0x60
+[    0.458831] slimbus:1 laddr:0x1, EAPC:0x0:0x50
+[    0.458923] slimbus:1 laddr:0x2, EAPC:0x5:0x50
+[    0.459014] slimbus:1 laddr:0x3, EAPC:0x1:0x50
+[    0.459014] input: pmic8xxx_pwrkey as /devices/platform/msm_ssbi.0/pm8921-core/pm8xxx-pwrkey/input/input0
+[    0.459136] slimbus:1 laddr:0x4, EAPC:0x0:0x60
+[    0.459686] Linux media interface: v0.10
+[    0.459747] Linux video capture interface: v2.00
+[    0.460449] Registered led device: led:red
+[    0.461425] Registered led device: led:green
+[    0.463073] msm_iommu_dev: device vpe mapped at f0600000, with 2 ctx banks
+[    0.463256] msm_iommu_dev: device mdp0 mapped at f0800000, with 2 ctx banks
+[    0.463409] msm_iommu_dev: device mdp1 mapped at f0a00000, with 2 ctx banks
+[    0.463592] msm_iommu_dev: device rot mapped at f0c00000, with 2 ctx banks
+[    0.463775] msm_iommu_dev: device ijpeg mapped at f0e00000, with 2 ctx banks
+[    0.463928] msm_iommu_dev: device vfe mapped at f1000000, with 2 ctx banks
+[    0.464111] msm_iommu_dev: device vcodec_a mapped at f1200000, with 2 ctx banks
+[    0.464263] msm_iommu_dev: device vcodec_b mapped at f1400000, with 2 ctx banks
+[    0.464447] msm_iommu_dev: device gfx3d mapped at f1600000, with 3 ctx banks
+[    0.464599] msm_iommu_dev: device jpegd mapped at f1800000, with 2 ctx banks
+[    0.464782] msm_iommu_dev: device gfx3d1 mapped at f1a00000, with 3 ctx banks
+[    0.464965] msm_iommu_dev: device vcap mapped at f1c00000, with 2 ctx banks
+[    0.465545] msm_iommu_ctx msm_iommu_ctx.2: context vpe_src using bank 0
+[    0.465728] msm_iommu_ctx msm_iommu_ctx.3: context vpe_dst using bank 1
+[    0.465972] msm_iommu_ctx msm_iommu_ctx.4: context mdp_port0_cb0 using bank 0
+[    0.466217] msm_iommu_ctx msm_iommu_ctx.5: context mdp_port0_cb1 using bank 1
+[    0.466430] msm_iommu_ctx msm_iommu_ctx.6: context mdp_port1_cb0 using bank 0
+[    0.466735] msm_iommu_ctx msm_iommu_ctx.7: context mdp_port1_cb1 using bank 1
+[    0.466949] msm_iommu_ctx msm_iommu_ctx.8: context rot_src using bank 0
+[    0.467163] msm_iommu_ctx msm_iommu_ctx.9: context rot_dst using bank 1
+[    0.467407] msm_iommu_ctx msm_iommu_ctx.10: context ijpeg_src using bank 0
+[    0.467590] msm_iommu_ctx msm_iommu_ctx.11: context ijpeg_dst using bank 1
+[    0.467834] msm_iommu_ctx msm_iommu_ctx.12: context vfe_imgwr using bank 0
+[    0.468017] msm_iommu_ctx msm_iommu_ctx.13: context vfe_misc using bank 1
+[    0.468261] msm_iommu_ctx msm_iommu_ctx.14: context vcodec_a_stream using bank 0
+[    0.468688] msm_iommu_ctx msm_iommu_ctx.15: context vcodec_a_mm1 using bank 1
+[    0.469024] msm_iommu_ctx msm_iommu_ctx.16: context vcodec_b_mm2 using bank 0
+[    0.469329] msm_iommu_ctx msm_iommu_ctx.17: context gfx3d_user using bank 0
+[    0.469604] msm_iommu_ctx msm_iommu_ctx.18: context gfx3d_priv using bank 1
+[    0.469818] msm_iommu_ctx msm_iommu_ctx.0: context jpegd_src using bank 0
+[    0.470031] msm_iommu_ctx msm_iommu_ctx.1: context jpegd_dst using bank 1
+[    0.470306] msm_iommu_ctx msm_iommu_ctx.19: context gfx3d1_user using bank 0
+[    0.470611] msm_iommu_ctx msm_iommu_ctx.20: context gfx3d1_priv using bank 1
+[    0.470886] msm_iommu_ctx msm_iommu_ctx.21: context vcap_vc using bank 0
+[    0.471099] msm_iommu_ctx msm_iommu_ctx.22: context vcap_vp using bank 1
+[    0.471374] Advanced Linux Sound Architecture Driver Version 1.0.25.
+[    0.472259] Bluetooth: Core ver 2.16
+[    0.472381] NET: Registered protocol family 31
+[    0.472381] Bluetooth: HCI device and connection manager initialized
+[    0.472412] Bluetooth: HCI socket layer initialized
+[    0.472442] Bluetooth: L2CAP socket layer initialized
+[    0.472778] Bluetooth: SCO socket layer initialized
+[    0.473327] cfg80211: Calling CRDA to update world regulatory domain
+[    0.473388] cfg80211: World regulatory domain updated:
+[    0.473388] cfg80211:   (start_freq - end_freq @ bandwidth), (max_antenna_gain, max_eirp)
+[    0.473419] cfg80211:   (2402000 KHz - 2472000 KHz @ 40000 KHz), (300 mBi, 2000 mBm)
+[    0.473419] cfg80211:   (2457000 KHz - 2482000 KHz @ 40000 KHz), (300 mBi, 2000 mBm)
+[    0.473449] cfg80211:   (2474000 KHz - 2494000 KHz @ 20000 KHz), (300 mBi, 2000 mBm)
+[    0.473449] cfg80211:   (5170000 KHz - 5250000 KHz @ 80000 KHz), (300 mBi, 2000 mBm)
+[    0.473480] cfg80211:   (5735000 KHz - 5835000 KHz @ 80000 KHz), (300 mBi, 2000 mBm)
+[    0.473480] cfg80211:   (57240000 KHz - 63720000 KHz @ 2160000 KHz), (N/A, 0 mBm)
+[    0.474578] Switching to clocksource gp_timer
+[    0.537689] NET: Registered protocol family 2
+[    0.538452] IP route cache hash table entries: 32768 (order: 5, 131072 bytes)
+[    0.542785] TCP established hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.551483] TCP bind hash table entries: 65536 (order: 8, 1310720 bytes)
+[    0.552337] TCP: Hash tables configured (established 131072 bind 65536)
+[    0.552337] TCP: reno registered
+[    0.552459] UDP hash table entries: 512 (order: 2, 24576 bytes)
+[    0.552581] UDP-Lite hash table entries: 512 (order: 2, 24576 bytes)
+[    0.553070] NET: Registered protocol family 1
+[    0.553771] RPC: Registered named UNIX socket transport module.
+[    0.553771] RPC: Registered udp transport module.
+[    0.553771] RPC: Registered tcp transport module.
+[    0.553802] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.553863] PCI: CLS 64 bytes, default 64
+[    0.554351] Trying to unpack rootfs image as initramfs...
+[    0.599914] Freeing initrd memory: 512K
+[    0.601745] Detected 9 counters on the L2CC PMU.
+[    0.603363] pil_qdsp6v4 pil_qdsp6v4.0: using secure boot
+[    0.605072] pil_riva pil_riva: using secure boot
+[    0.607696] pil_dsps pil_dsps: using secure boot
+[    0.608917] pil_gss pil_gss: using secure boot
+[    0.612243] smd_channel_probe_worker: allocation table not initialized
+[    0.624298] msm_dsps driver version 4.03.
+[    0.627563] NET: Registered protocol family 27
+[    0.633331] lpass_fatal_init: lpass SSR driver init'ed.
+[    0.633666] wcnss_8960: module initialized
+[    0.634368] gss_8064_init: gss fatal driver init'ed.
+[    0.635314] acpuclk-8064 acpuclk-8064: SPEED BIN: 1
+[    0.635345] acpuclk-8064 acpuclk-8064: ACPU PVS: 4
+[    0.638275] acpuclk-8064 acpuclk-8064: CPU0: 14 frequencies supported
+[    0.638305] acpuclk-8064 acpuclk-8064: CPU1: 14 frequencies supported
+[    0.638336] acpuclk-8064 acpuclk-8064: CPU2: 14 frequencies supported
+[    0.638336] acpuclk-8064 acpuclk-8064: CPU3: 14 frequencies supported
+[    0.641418] msm_rpm_log_probe: OK
+[    0.648590] L2 Error detected!
+[    0.648590] 	L2ESR    = 0x00010002
+[    0.648590] 	L2ESYNR0 = 0x2200c094
+[    0.648620] 	L2ESYNR1 = 0x16015204
+[    0.648620] 	L2EAR0   = 0x880012d1
+[    0.648651] 	L2EAR1   = 0x00000006
+[    0.648651] 	CPU bitmap = 0x1
+[    0.648651] L2 master port slave error
+[    0.648681] ------------[ cut here ]------------
+[    0.648712] WARNING: at /tmp/k/msm/arch/arm/mach-msm/cache_erp.c:426 msm_l2_erp_irq+0x1d0/0x260()
+[    0.648712] L2 master port error detected
+[    0.648742] Modules linked in:
+[    0.648773] [<c010c1a4>] (unwind_backtrace+0x0/0x11c) from [<c0182a10>] (warn_slowpath_common+0x4c/0x64)
+[    0.648803] [<c0182a10>] (warn_slowpath_common+0x4c/0x64) from [<c0182aa8>] (warn_slowpath_fmt+0x2c/0x3c)
+[    0.648834] [<c0182aa8>] (warn_slowpath_fmt+0x2c/0x3c) from [<c017eaec>] (msm_l2_erp_irq+0x1d0/0x260)
+[    0.648864] [<c017eaec>] (msm_l2_erp_irq+0x1d0/0x260) from [<c01dd818>] (handle_irq_event_percpu+0x84/0x270)
+[    0.648895] [<c01dd818>] (handle_irq_event_percpu+0x84/0x270) from [<c01dda40>] (handle_irq_event+0x3c/0x5c)
+[    0.648925] [<c01dda40>] (handle_irq_event+0x3c/0x5c) from [<c01e05e0>] (handle_fasteoi_irq+0xd8/0x124)
+[    0.648986] [<c01e05e0>] (handle_fasteoi_irq+0xd8/0x124) from [<c01dd204>] (generic_handle_irq+0x20/0x30)
+[    0.649017] [<c01dd204>] (generic_handle_irq+0x20/0x30) from [<c0106a20>] (handle_IRQ+0x7c/0xc0)
+[    0.649047] [<c0106a20>] (handle_IRQ+0x7c/0xc0) from [<c0100508>] (gic_handle_irq+0x90/0x10c)
+[    0.649078] [<c0100508>] (gic_handle_irq+0x90/0x10c) from [<c09272c0>] (__irq_svc+0x40/0x70)
+[    0.649108] Exception stack(0xc005de38 to 0xc005de80)
+[    0.649108] de20:                                                       c0f31c14 00000000
+[    0.649139] de40: 00060006 00000000 60000013 eedf79c0 c017e91c 00000022 c0f31c14 c0f31bf4
+[    0.649139] de60: 60000013 00000000 f1e000c0 c005de80 c0926ec0 c0926ec4 60000013 ffffffff
+[    0.649169] [<c09272c0>] (__irq_svc+0x40/0x70) from [<c0926ec4>] (_raw_spin_unlock_irqrestore+0x10/0x3c)
+[    0.649200] [<c0926ec4>] (_raw_spin_unlock_irqrestore+0x10/0x3c) from [<c01dee0c>] (__setup_irq+0x2c0/0x3a0)
+[    0.649230] [<c01dee0c>] (__setup_irq+0x2c0/0x3a0) from [<c01defc4>] (request_threaded_irq+0xd8/0x130)
+[    0.649261] [<c01defc4>] (request_threaded_irq+0xd8/0x130) from [<c017e5cc>] (msm_cache_erp_probe+0x98/0x1ec)
+[    0.649291] [<c017e5cc>] (msm_cache_erp_probe+0x98/0x1ec) from [<c04d8f70>] (platform_drv_probe+0x14/0x18)
+[    0.649322] [<c04d8f70>] (platform_drv_probe+0x14/0x18) from [<c04d7ca0>] (driver_probe_device+0x134/0x334)
+[    0.649353] [<c04d7ca0>] (driver_probe_device+0x134/0x334) from [<c04d7f08>] (__driver_attach+0x68/0x8c)
+[    0.649383] [<c04d7f08>] (__driver_attach+0x68/0x8c) from [<c04d6210>] (bus_for_each_dev+0x48/0x80)
+[    0.649414] [<c04d6210>] (bus_for_each_dev+0x48/0x80) from [<c04d729c>] (bus_add_driver+0x100/0x26c)
+[    0.649444] [<c04d729c>] (bus_add_driver+0x100/0x26c) from [<c04d83e0>] (driver_register+0x9c/0x120)
+[    0.649475] [<c04d83e0>] (driver_register+0x9c/0x120) from [<c0100644>] (do_one_initcall+0x90/0x160)
+[    0.649505] [<c0100644>] (do_one_initcall+0x90/0x160) from [<c0e00cd4>] (kernel_init+0xec/0x1a8)
+[    0.649536] [<c0e00cd4>] (kernel_init+0xec/0x1a8) from [<c0106c6c>] (kernel_thread_exit+0x0/0x8)
+[    0.649566] ---[ end trace da227214a82491b8 ]---
+[    0.650604] usbcore: registered new interface driver hsic_sysmon
+[    0.651123] audit: initializing netlink socket (disabled)
+[    0.651245] type=2000 audit(0.640:1): initialized
+[    0.823730] highmem bounce pool size: 64 pages
+[    0.851470] NFS: Registering the id_resolver key type
+[    0.855865] fuse init (API version 7.18)
+[    0.857208] msgmni has been set to 1333
+[    0.857360] SELinux:  Registering netfilter hooks
+[    0.859832] cryptomgr_test used greatest stack depth: 7064 bytes left
+[    0.866485] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 248)
+[    0.866516] io scheduler noop registered
+[    0.866546] io scheduler deadline registered
+[    0.867095] io scheduler cfq registered (default)
+[    0.882568] Couldnt find lvds_clk
+[    0.883270] mipi_dsi base phy_addr = 0x4700000 virt = 0xf2000000
+[    0.883361] mmss_sfpb  base phy_addr = 0x5700000,virt = 0xf00c4000
+[    0.883789] 
+[    0.883789]  name = mipi_video_chimei_wxga, prim_display = hdmi_msm
+[    0.883819] 
+[    0.883819]  name = mipi_video_chimei_wuxga, prim_display = hdmi_msm
+[    0.883850] 
+[    0.883880]  name = lvds_hdmi_it6263, prim_display = hdmi_msm
+[    0.883911] 
+[    0.883911]  name = hdmi_msm, prim_display = hdmi_msm
+[    0.885589] hdmi_msm hdmi_msm.1: WARNING: HDCP disabled
+[    0.885955] setting pdata->panel_info.fb_num to 2. type: 7
+[    0.900146] FrameBuffer[0] 1920x1080 size=16588800 bytes is registered successfully!
+[    0.906219] Registered led device: lcd-backlight
+[    0.906311] mdp4_dtv_vsync_init: ndx=0
+[    0.906555] hdmi_msm hdmi_msm.1: external_common_state_create: sysfs group e360dc08
+[    1.014984] hdmi_msm hdmi_msm.1: hdmi_msm_config_hdcp_feature: HDCP Feature: Disabled
+[    1.016265] setting pdata->panel_info.fb_num to 2. type: 10
+[    1.016540] Inside writeback_driver_init
+[    1.016876] Inside writeback_probe
+[    1.017974] FrameBuffer[1] 1280x720 size=0 bytes is registered successfully!
+[    1.023620] hdmi_msm hdmi_msm.1: hdmi: HDMI HPD: QDSP OFF
+[    1.026153] 
+[    1.026153]  msm_vidc_enc: Inside vid_enc_init()
+[    1.026763] 
+[    1.026763]  msm_vidc_enc: Inside vid_enc_vcd_init()
+[    1.029449] msm_serial_hs.0: ttyHS0 at MMIO 0x16540000 (irq = 188) is a MSM HS UART
+[    1.029785] msm_serial_hs module loaded
+[    1.030181] msm_serial_hsl: detected port #1
+[    1.030395] msm_serial_hsl.1: ttyHSL1 at MMIO 0x12450000 (irq = 225) is a MSM
+[    1.030731] msm_serial_hsl: detected port #0
+[    1.030914] msm_serial_hsl.0: ttyHSL0 at MMIO 0x16640000 (irq = 190) is a MSM
+[    1.031066] msm_serial_hsl: console setup on port #0
+[    1.515167] hdmi_msm hdmi_msm.1: hdmi_msm_ddc_read_retry: failed timout, retry=0
+[    2.015289] hdmi_msm hdmi_msm.1: hdmi_msm_ddc_read_retry: timedout(7), DDC SW Status=00000000, HW Status=00000000, Int Ctrl=00000000
+[    2.515319] hdmi_msm hdmi_msm.1: hdmi_msm_ddc_read_retry: failed timout, retry=0
+[    3.015350] hdmi_msm hdmi_msm.1: hdmi_msm_ddc_read_retry: timedout(7), DDC SW Status=00000000, HW Status=00000000, Int Ctrl=00000000
+[    3.134338] console [ttyHSL0] enabled
+[    3.138275] msm_serial_hsl: driver initialized
+[    3.144439] msm_rotator_probe: rotator_hw_revision=2
+[    3.149444] hdmi_msm hdmi_msm.1: EDID: type=4 block not found in EDID block
+[    3.155548] hdmi_msm hdmi_msm.1: EDID: type=7 block not found in EDID block
+[    3.162445] hdmi_msm hdmi_msm.1: EDID (V=1.3, #CEABlocks=1[V3], ID=INS, IEEE=0c03, EDID-Ext=0x02)
+[    3.171508] hdmi_msm hdmi_msm.1: hdmi_msm_send_event: hdmi state switched to 1
+[    3.178558] hdmi_msm hdmi_msm.1: HDMI HPD: CONNECTED: send ONLINE
+[    3.184631] hdmi_msm hdmi_msm.1: HDMI HPD: sense : send HDCP_PASS
+[    3.191253] diagchar initialized now
+[    3.198547] kgsl kgsl-3d0: |kgsl_iommu_init| MMU type set for device is IOMMU
+[    3.221435] brd: module loaded
+[    3.229827] loop: module loaded
+[    3.232452] i2c-core: driver [isa1200] using legacy suspend method
+[    3.238128] i2c-core: driver [isa1200] using legacy resume method
+[    3.246520] tabla-slim tabla-slim: Platform data from board file
+[    3.416229] wcd9xxx_slim_probe: failed to get slimbus tabla-slim logical address: -6
+[    3.427185] tabla2x-slim tabla2x-slim: Platform data from board file
+[    3.503143] wcd9xxx_check_codec_type: codec is tabla_codec
+[    3.507537] wcd9xxx_check_codec_type: Read codec idbytes & version
+[    3.507568] byte_0[00000002] byte_1[00000000] byte_2[00000000]
+[    3.507568]  byte_3[00000001] version = 2
+[    3.525421] i2c-core: driver [tabla-i2c-core] using legacy suspend method
+[    3.531188] i2c-core: driver [tabla-i2c-core] using legacy resume method
+[    3.541320] SCSI Media Changer driver v0.25 
+[    3.545959] spi_qsd spi_qsd.0: master is unqueued, this is deprecated
+[    3.555145] tun: Universal TUN/TAP device driver, 1.6
+[    3.559265] tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+[    3.565673] rmnet_init: BAM devices[8]
+[    3.604492] SLIP: version 0.8.4-NET3.019-NEWTTY (dynamic channels, max=256) (6 bit encapsulation enabled).
+[    3.613220] CSLIP: code copyright 1989 Regents of the University of California.
+[    3.620758] wcnss_wlan probed in built-in mode
+[    3.629211] usbcore: registered new interface driver asix
+[    3.633819] usbcore: registered new interface driver cdc_ether
+[    3.639678] usbcore: registered new interface driver net1080
+[    3.645233] usbcore: registered new interface driver cdc_subset
+[    3.651184] usbcore: registered new interface driver zaurus
+[    3.657073] usbcore: registered new interface driver cdc_ncm
+[    3.663665] msm_otg msm_otg: msm_otg probe
+[    3.666900] msm_otg msm_otg: failed to get phy_clk
+[    3.671661] msm_otg msm_otg: OTG regs = f00e8000
+[    3.680084] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    3.689300] msm_ehci_host msm_ehci_host.0: phy_reset: success
+[    3.795349] msm_ehci_host msm_ehci_host.0: Qualcomm EHCI Host Controller
+[    3.801330] msm_ehci_host msm_ehci_host.0: new USB bus registered, assigned bus number 1
+[    3.835388] msm_ehci_host msm_ehci_host.0: irq 220, io mem 0x12520000
+[    3.855316] msm_ehci_host msm_ehci_host.0: USB 2.0 started, EHCI 1.00
+[    3.860900] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+[    3.867553] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    3.874694] usb usb1: Product: Qualcomm EHCI Host Controller
+[    3.880371] usb usb1: Manufacturer: Linux 3.4.0-g40c971be ehci_hcd
+[    3.886535] usb usb1: SerialNumber: msm_ehci_host.0
+[    3.892089] hub 1-0:1.0: USB hub found
+[    3.895141] hub 1-0:1.0: 1 port detected
+[    3.902435] msm_ehci_host msm_ehci_host.1: phy_reset: success
+[    4.015350] msm_ehci_host msm_ehci_host.1: Qualcomm EHCI Host Controller
+[    4.021331] msm_ehci_host msm_ehci_host.1: new USB bus registered, assigned bus number 2
+[    4.055389] msm_ehci_host msm_ehci_host.1: irq 247, io mem 0x12530000
+[    4.075317] msm_ehci_host msm_ehci_host.1: USB 2.0 started, EHCI 1.00
+[    4.080932] usb usb2: New USB device found, idVendor=1d6b, idProduct=0002
+[    4.087554] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    4.094726] usb usb2: Product: Qualcomm EHCI Host Controller
+[    4.100463] usb usb2: Manufacturer: Linux 3.4.0-g40c971be ehci_hcd
+[    4.106567] usb usb2: SerialNumber: msm_ehci_host.1
+[    4.112030] hub 2-0:1.0: USB hub found
+[    4.115142] hub 2-0:1.0: 1 port detected
+[    4.120300] usbcore: registered new interface driver cdc_acm
+[    4.124938] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    4.132965] Initializing USB Mass Storage driver...
+[    4.138031] usbcore: registered new interface driver usb-storage
+[    4.143768] USB Mass Storage support registered.
+[    4.148529] usbcore: registered new interface driver ums-alauda
+[    4.154357] usbcore: registered new interface driver ums-cypress
+[    4.160461] usbcore: registered new interface driver ums-datafab
+[    4.166381] usbcore: registered new interface driver ums-freecom
+[    4.172332] usbcore: registered new interface driver ums-isd200
+[    4.178283] usbcore: registered new interface driver ums-jumpshot
+[    4.184326] usbcore: registered new interface driver ums-karma
+[    4.190185] usbcore: registered new interface driver ums-onetouch
+[    4.196258] usbcore: registered new interface driver ums-sddr09
+[    4.202178] usbcore: registered new interface driver ums-sddr55
+[    4.208068] usbcore: registered new interface driver ums-usbat
+[    4.213958] usbcore: registered new interface driver usbserial
+[    4.215484] usb 1-1: new high-speed USB device number 2 using msm_ehci_host
+[    4.226684] usbserial: USB Serial Driver core
+[    4.230957] usbcore: registered new interface driver ftdi_sio
+[    4.236663] USB Serial support registered for FTDI USB Serial Device
+[    4.243011] ftdi_sio: v1.6.0:USB FTDI Serial Converters Driver
+[    4.248901] usbcore: registered new interface driver qc_csvt
+[    4.254455] USB Serial support registered for qc_csvt
+[    4.259552] usbcore: registered new interface driver usb_ehset_test
+[    4.265808] usbcore: registered new interface driver diag_bridge
+[    4.272338] usbcore: registered new interface driver mdm_bridge
+[    4.280212] usbcore: registered new interface driver ks_bridge
+[    4.285064] ksb_init: init done
+[    4.288421] usbcore: registered new interface driver ipc_bridge
+[    4.294830] msm_otg msm_otg: phy_reset: success
+[    4.301269] msm_hsusb msm_hsusb: [ci13xxx_start] hw_ep_max = 32
+[    4.306701] mbim_init: initialize 1 instances
+[    4.310791] mbim_init: Initialized 1 ports
+[    4.320068] rndis_qc_init: initialize rndis QC instance
+[    4.325592] android_usb gadget: Mass Storage Function, version: 2009/09/11
+[    4.331481] android_usb gadget: Number of LUNs=1
+[    4.336120]  lun0: LUN: removable file: (no medium)
+[    4.342071] android_usb gadget: android_usb ready
+[    4.347625] mousedev: PS/2 mouse device common for all mice
+[    4.354583] usbcore: registered new interface driver xpad
+[    4.378448] usb 1-1: New USB device found, idVendor=0b6a, idProduct=4d52
+[    4.384124] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    4.391296] usb 1-1: Product: MAX64380
+[    4.394958] usb 1-1: Manufacturer: Maxim
+[    4.398925] usb 1-1: SerialNumber: 12345
+[    4.405426] couldn't get usb power supply
+[    4.585510] msm_otg msm_otg: Failed notifying 3 charger type to PMIC
+[    4.590881] msm_otg msm_otg: Avail curr from USB = 1500
+[    4.600036] msm_hsusb msm_hsusb: CI13XXX_CONTROLLER_RESET_EVENT received
+[    4.715362] usb 2-1: new high-speed USB device number 2 using msm_ehci_host
+[    4.755493] qup_i2c qup_i2c.3: QUP: I2C status flags :0x1300c8, irq:183
+[    4.761138] qup_i2c qup_i2c.3: I2C slave addr:0x5b not connected
+[    4.805389] qup_i2c qup_i2c.3: QUP: I2C status flags :0x1300c8, irq:183
+[    4.811035] qup_i2c qup_i2c.3: I2C slave addr:0x5b not connected
+[    4.855377] qup_i2c qup_i2c.3: QUP: I2C status flags :0x1300c8, irq:183
+[    4.860992] qup_i2c qup_i2c.3: I2C slave addr:0x5b not connected
+[    4.867492] usb 2-1: New USB device found, idVendor=0424, idProduct=2514
+[    4.873626] usb 2-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+[    4.881561] hub 2-1:1.0: USB hub found
+[    4.884613] hub 2-1:1.0: 4 ports detected
+[    4.905364] atmel_mxt_ts 3-005b: __mxt_read_reg: i2c transfer failed
+[    4.910675] atmel_mxt_ts 3-005b: Changing to bootloader address: 5b -> 35
+[    4.917388] qup_i2c qup_i2c.3: QUP: I2C status flags :0x11100c8, irq:183
+[    4.924163] qup_i2c qup_i2c.3: I2C slave addr:0x35 not connected
+[    4.930175] atmel_mxt_ts 3-005b: mxt_check_bootloader: i2c recv failed
+[    4.995574] atmel_mxt_ts: probe of 3-005b failed with error -5
+[    5.000457] cyttsp_init:Cypress TrueTouch(R) Standard Product
+[    5.006225] cyttsp_init:I2C Touchscreen Driver (Built Dec 27 2026 @ 22:23:48)
+[    5.013732] lis3dh_acc accelerometer driver: init
+[    5.018035] i2c-core: driver [lis3dh_acc] using legacy suspend method
+[    5.024353] i2c-core: driver [lis3dh_acc] using legacy resume method
+[    5.032196] using rtc device, pm8xxx_rtc, for alarms
+[    5.036102] rtc-pm8xxx rtc-pm8xxx: rtc core: registered pm8xxx_rtc as rtc0
+[    5.043487] i2c /dev entries driver
+[    5.047271] lirc_dev: IR Remote Control driver registered, major 236 
+[    5.052886] IR NEC protocol handler initialized
+[    5.058624] uvcvideo: Found UVC 1.10 device MAX64380 (0b6a:4d52)
+[    5.065948] input: MAX64380 as /devices/platform/msm_ehci_host.0/usb1/1-1/1-1:1.0/input/input1
+[    5.073883] uvcvideo: Found UVC 1.10 device MAX64380 (0b6a:4d52)
+[    5.081054] uvcvideo: Unable to create debugfs 1-2 directory.
+[    5.086669] input: MAX64380 as /devices/platform/msm_ehci_host.0/usb1/1-1/1-1:1.2/input/input2
+[    5.094757] usbcore: registered new interface driver uvcvideo
+[    5.100219] USB Video Class driver (1.1.1)
+[    5.165527] usb 2-1.2: new low-speed USB device number 3 using msm_ehci_host
+[    5.216522] msm_sensor_i2c_probe h2c_tc358743xbg probe succeeded
+[    5.221496] msm_eeprom_probe probe_fail
+[    5.226013] msm_server_update_sensor_info mctl_node_name[0] = video3
+[    5.234405] msm_cam_server_request_irq IRQ Router hw is not present. 
+[    5.239929] msm_cam_server_request_irq IRQ Router hw is not present. 
+[    5.247985] msm_cam_server_request_irq IRQ Router hw is not present. 
+[    5.259155] pm8xxx_adc_probe: failed to request pa_therm vreg with error -517
+[    5.292175] pm8xxx_tm_probe: OK
+[    5.295074] pm8xxx_tm_probe: OK
+[    5.299285] device-mapper: ioctl: 4.22.0-ioctl (2011-10-19) initialised: dm-devel@redhat.com
+[    5.307159] Bluetooth: HCI UART driver ver 2.2
+[    5.311218] Bluetooth: HCIATH3K protocol initialized
+[    5.316864] usb 2-1.2: New USB device found, idVendor=046d, idProduct=c05a
+[    5.322937] usb 2-1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[    5.330963] usb 2-1.2: Product: USB Optical Mouse
+[    5.335021] usb 2-1.2: Manufacturer: Logitech
+[    5.335174] cpuidle: using governor ladder
+[    5.335205] cpuidle: using governor menu
+[    5.336151] mmc0: SDCC Version: 0x06000018
+[    5.351928] mmc0: bam physical base=0x12402000
+[    5.355804] mmc0: bam virtual base=0xf00f8000
+[    5.360107] sps:BAM 0x12402000 is registered.
+[    5.364257] mmc0: BAM device registered. bam_handle=0xed14dc00
+[    5.372406] sps:BAM 0x12402000 enabled: ver:0x5, number of pipes:6
+[    5.380859] mmc0: Qualcomm MSM SDCC-BAM at 0x0000000012402000 irq 130
+[    5.386657] mmc0: Qualcomm MSM SDCC-DML at 0x0000000012400800
+[    5.392272] mmc0: No card detect facilities available
+[    5.399719] mmc0: Qualcomm MSM SDCC-core at 0x0000000012400000 irq 136,0 dma -1 dmacrcri -1
+[    5.407257] mmc0: Controller capabilities: 0x0000019a
+[    5.412139] mmc0: 8 bit data mode enabled
+[    5.416198] mmc0: 4 bit data mode disabled
+[    5.420227] mmc0: polling status mode disabled
+[    5.424621] mmc0: MMC clock 400000 -> 192000000 Hz, PCLK 0 Hz
+[    5.430358] mmc0: Slot eject status = 0
+[    5.434143] mmc0: Power save feature enable = 1
+[    5.438781] mmc0: SPS-BAM data transfer mode available
+[    5.444061] mmc1: SDCC Version: 0x06000018
+[    5.467376] mmc1: bam physical base=0x12182000
+[    5.470825] mmc1: bam virtual base=0xf01f4000
+[    5.475250] sps:BAM 0x12182000 is registered.
+[    5.479522] mmc1: BAM device registered. bam_handle=0xed0dc000
+[    5.503875] sps:BAM 0x12182000 enabled: ver:0x5, number of pipes:6
+[    5.512725] mmc1: Qualcomm MSM SDCC-BAM at 0x0000000012182000 irq 128
+[    5.518432] mmc1: Qualcomm MSM SDCC-DML at 0x0000000012180800
+[    5.527954] mmc1: Qualcomm MSM SDCC-core at 0x0000000012180000 irq 134,314 dma -1 dmacrcri -1
+[    5.535522] mmc1: Controller capabilities: 0x0000019a
+[    5.540527] mmc1: 8 bit data mode disabled
+[    5.544616] mmc1: 4 bit data mode enabled
+[    5.548614] mmc1: polling status mode disabled
+[    5.552978] mmc1: MMC clock 400000 -> 192000000 Hz, PCLK 0 Hz
+[    5.558929] mmc1: Slot eject status = 1
+[    5.562561] mmc1: Power save feature enable = 1
+[    5.567138] mmc1: SPS-BAM data transfer mode available
+[    5.572631] mmc2: SDCC Version: 0x06000018
+[    5.577545] mmc2: bam physical base=0x121c2000
+[    5.580963] mmc2: bam virtual base=0xf032c000
+[    5.585540] sps:BAM 0x121c2000 is registered.
+[    5.589508] mmc2: BAM device registered. bam_handle=0xed197600
+[    5.595886] mmc0: new high speed DDR MMC card at address 0001
+[    5.601989] sps:BAM 0x121c2000 enabled: ver:0x5, number of pipes:6
+[    5.607574] mmcblk0: mmc0:0001 SEM04G 3.68 GiB 
+[    5.613403] mmc2: Qualcomm MSM SDCC-BAM at 0x00000000121c2000 irq 127
+[    5.619110] mmc2: Qualcomm MSM SDCC-DML at 0x00000000121c0800
+[    5.624755] mmc2: No card detect facilities available
+[    5.630065] msmsdcc_vreg_get_voltage: regulator_get_voltage(sdc_vdd_io) failed. rc=-22
+[    5.638671] mmc2: Qualcomm MSM SDCC-core at 0x00000000121c0000 irq 133,0 dma -1 dmacrcri -1
+[    5.646179] mmc2: Controller capabilities: 0x0000019a
+[    5.651092] mmc2: 8 bit data mode disabled
+[    5.655120] mmc2: 4 bit data mode enabled
+[    5.659149] mmc2: polling status mode disabled
+[    5.663574] mmc2: MMC clock 400000 -> 48000000 Hz, PCLK 0 Hz
+[    5.669250] mmc2: Slot eject status = 0
+[    5.673004] mmc2: Power save feature enable = 1
+[    5.677673] mmc2: SPS-BAM data transfer mode available
+[    5.683715]  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20 p21
+[    5.687591] input: Logitech USB Optical Mouse as /devices/platform/msm_ehci_host.1/usb2/2-1/2-1.2/2-1.2:1.0/input/input3
+[    5.687957] generic-usb 0003:046D:C05A.0001: input: USB HID v1.11 Mouse [Logitech USB Optical Mouse] on usb-msm_ehci_host.1-1.2/input0
+[    5.688110] usbcore: registered new interface driver usbhid
+[    5.688110] usbhid: USB HID core driver
+[    5.690032] ashmem: initialized
+[    5.690277] logger: created 256K log 'log_main'
+[    5.690521] logger: created 256K log 'log_events'
+[    5.690765] logger: created 256K log 'log_radio'
+[    5.691070] logger: created 256K log 'log_system'
+[    5.694213] coresight-tpiu coresight-tpiu.0: TPIU initialized
+[    5.695770] coresight-etb coresight-etb.0: ETB initialized
+[    5.696685] coresight-funnel coresight-funnel.0: FUNNEL initialized
+[    5.698638] coresight-etm coresight-etm.0: ETM REG dump setup failed/unsupported
+[    5.699279] coresight-etm coresight-etm.0: ETM initialized
+[    5.705200] coresight-etb coresight-etb.0: ETB enabled
+[    5.705261] coresight-funnel coresight-funnel.0: FUNNEL inport 0 enabled
+[    5.705383] coresight-etm coresight-etm.0: ETM tracing enabled
+[    5.705657] coresight-etm coresight-etm.1: ETM REG dump setup failed/unsupported
+[    5.706268] coresight-etm coresight-etm.1: ETM initialized
+[    5.706298] coresight-funnel coresight-funnel.0: FUNNEL inport 1 enabled
+[    5.706390] coresight-etm coresight-etm.1: ETM tracing enabled
+[    5.818786] coresight-etm coresight-etm.2: ETM REG dump setup failed/unsupported
+[    5.827697] coresight-etm coresight-etm.2: ETM initialized
+[    5.832214] coresight-funnel coresight-funnel.0: FUNNEL inport 4 enabled
+[    5.838958] coresight-etm coresight-etm.2: ETM tracing enabled
+[    5.844940] coresight-etm coresight-etm.3: ETM REG dump setup failed/unsupported
+[    5.852691] coresight-etm coresight-etm.3: ETM initialized
+[    5.857604] coresight-funnel coresight-funnel.0: FUNNEL inport 5 enabled
+[    5.864257] coresight-etm coresight-etm.3: ETM tracing enabled
+[    5.876312] msmsdcc_vreg_get_voltage: regulator_get_voltage(sdc_vdd_io) failed. rc=-22
+[    5.884826] usbcore: registered new interface driver snd-usb-audio
+[    5.892059] tabla_probe
+[    5.895721] msm_pcm_probe: dev name msm-voip-dsp
+[    5.899749] msm-dai-q6-mi2s msm-dai-q6-mi2s: msm_dai_q6_mi2s_platform_data_validation: playback sdline 0 capture sdline 8
+[    5.906677] msmsdcc_vreg_get_voltage: regulator_get_voltage(sdc_vdd_io) failed. rc=-22
+[    5.923370] msm-dai-q6-mi2s msm-dai-q6-mi2s: msm_dai_q6_mi2s_platform_data_validation: playback ch_max 0 capture ch_mx 8
+[    5.940063] msm_pcm_probe: dev name msm-pcm-dsp
+[    5.949096] msmsdcc_vreg_get_voltage: regulator_get_voltage(sdc_vdd_io) failed. rc=-22
+[    5.949218] msm_pcm_probe: dev name msm-multi-ch-pcm-dsp
+[    5.949615] msm_pcm_probe: dev name msm-lowlatency-pcm-dsp
+[    5.951263] msm_compr_probe: dev name msm-compr-dsp
+[    5.952056] msm-pcm-lpa msm-pcm-lpa: msm_pcm_probe: dev name msm-pcm-lpa
+[    5.953552] msm8930_audio_init: Not the right machine type
+[    5.953552] msm_audio_init: Not the right machine type
+[    5.953582] msm_audio_init: Not APQ8064 in I2S mode
+[    6.010772] mmc2: queuing unknown CIS tuple 0x01 (3 bytes)
+[    6.023742] mmc2: queuing unknown CIS tuple 0x1a (5 bytes)
+[    6.031921] mmc2: queuing unknown CIS tuple 0x1b (8 bytes)
+[    6.037170] mmc2: queuing unknown CIS tuple 0x14 (0 bytes)
+[    6.050170] mmc2: queuing unknown CIS tuple 0x80 (1 bytes)
+[    6.055694] mmc2: queuing unknown CIS tuple 0x81 (1 bytes)
+[    6.055938] asoc: snd-soc-dummy-dai <-> MultiMedia1 mapping ok
+[    6.066406] mmc2: queuing unknown CIS tuple 0x82 (1 bytes)
+[    6.067138] asoc: snd-soc-dummy-dai <-> MultiMedia2 mapping ok
+[    6.077606] mmc2: new high speed SDIO card at address 0001
+[    6.078308] asoc: snd-soc-dummy-dai <-> CS-VOICE mapping ok
+[    6.079650] asoc: snd-soc-dummy-dai <-> VoIP mapping ok
+[    6.080932] asoc: snd-soc-dummy-dai <-> MultiMedia3 mapping ok
+[    6.082275] asoc: snd-soc-dummy-dai <-> SLIMBUS0_HOSTLESS mapping ok
+[    6.083648] asoc: snd-soc-dummy-dai <-> INT_FM_HOSTLESS mapping ok
+[    6.084869] asoc: msm-stub-rx <-> msm-dai-q6.241 mapping ok
+[    6.086120] asoc: msm-stub-tx <-> msm-dai-q6.240 mapping ok
+[    6.087463] asoc: snd-soc-dummy-dai <-> MultiMedia4 mapping ok
+[    6.088836] asoc: snd-soc-dummy-dai <-> AUXPCM_HOSTLESS mapping ok
+[    6.090118] asoc: snd-soc-dummy-dai <-> HDMI_HOSTLESS mapping ok
+[    6.091522] asoc: snd-soc-dummy-dai <-> VOICE_STUB mapping ok
+[    6.092895] asoc: snd-soc-dummy-dai <-> VOLTE_STUB mapping ok
+[    6.094268] asoc: snd-soc-dummy-dai <-> MultiMedia5 mapping ok
+[    6.095672] asoc: snd-soc-dummy-dai <-> VOICE2_STUB mapping ok
+[    6.169677] asoc: tabla_rx1 <-> msm-dai-q6.16384 mapping ok
+[    6.180725] asoc: tabla_tx1 <-> msm-dai-q6.16385 mapping ok
+[    6.186553] asoc: msm-stub-rx <-> msm-dai-q6.12288 mapping ok
+[    6.192413] asoc: msm-stub-tx <-> msm-dai-q6.12289 mapping ok
+[    6.198272] asoc: msm-stub-rx <-> msm-dai-q6.12292 mapping ok
+[    6.204101] asoc: msm-stub-tx <-> msm-dai-q6.12293 mapping ok
+[    6.209991] asoc: msm-stub-rx <-> msm-dai-q6-hdmi.8 mapping ok
+[    6.216033] asoc: msm-stub-rx <-> msm-dai-q6.224 mapping ok
+[    6.221710] asoc: msm-stub-tx <-> msm-dai-q6.225 mapping ok
+[    6.227539] asoc: msm-stub-rx <-> msm-dai-q6.2 mapping ok
+[    6.233032] asoc: msm-stub-tx <-> msm-dai-q6.3 mapping ok
+[    6.238586] asoc: tabla_rx2 <-> msm-dai-stub mapping ok
+[    6.243865] asoc: tabla_tx1 <-> msm-dai-stub mapping ok
+[    6.249359] asoc: msm-stub-rx <-> msm-dai-q6.16386 mapping ok
+[    6.255187] asoc: msm-stub-tx <-> msm-dai-q6.16387 mapping ok
+[    6.261230] asoc: tabla_tx2 <-> msm-dai-q6.16389 mapping ok
+[    6.267028] asoc: tabla_rx3 <-> msm-dai-q6.16388 mapping ok
+[    6.272705] asoc: msm-stub-rx <-> msm-dai-q6.16392 mapping ok
+[    6.278625] asoc: msm-stub-tx <-> msm-dai-q6.16393 mapping ok
+[    6.284484] asoc: tabla_tx3 <-> msm-dai-stub mapping ok
+[    6.289825] asoc: msm-stub-rx <-> msm-dai-q6.16390 mapping ok
+[    6.295684] asoc: msm-stub-tx <-> msm-dai-q6.16391 mapping ok
+[    6.304504] input: apq8064-tabla-snd-card Button Jack as /devices/platform/soc-audio.0/sound/card1/input4
+[    6.313537] input: apq8064-tabla-snd-card Headset Jack as /devices/platform/soc-audio.0/sound/card1/input5
+[    6.330139] oprofile: using arm/armv7-krait
+[    6.333496] u32 classifier
+[    6.336059]     Actions configured
+[    6.339385] Netfilter messages via NETLINK v0.30.
+[    6.344207] nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+[    6.351776] ctnetlink v0.93: registering with nfnetlink.
+[    6.357055] NF_TPROXY: Transparent proxy support initialized, version 4.1.0
+[    6.363006] NF_TPROXY: Copyright (c) 2006-2007 BalaBit IT Ltd.
+[    6.369812] xt_time: kernel timezone is -0000
+[    6.374328] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    6.379364] arp_tables: (C) 2002 David S. Miller
+[    6.383392] TCP: cubic registered
+[    6.386566] Initializing XFRM netlink socket
+[    6.392150] NET: Registered protocol family 10
+[    6.401428] Mobile IPv6
+[    6.402923] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    6.408782] IPv6 over IPv4 tunneling driver
+[    6.413421] NET: Registered protocol family 17
+[    6.417053] Bridge firewalling registered
+[    6.420837] Ebtables v2.0 registered
+[    6.424499] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    6.430603] Registering the dns_resolver key type
+[    6.435882] VFP support v0.3: implementor 51 architecture 64 part 6f variant 1 rev 0
+[    6.442779] Registering SWP/SWPB emulation handler
+[    6.447509] clock_late_init: Removing enables held for handed-off clocks
+[    6.468200] MSM Watchdog Initialized
+[    6.482391] gpio_set_debounce: gpio-186 status -22
+[    6.482696] input: gpio-keys as /devices/platform/gpio-keys/input/input6
+[    6.488708] rtc-pm8xxx rtc-pm8xxx: setting system clock to 2009-01-02 13:22:24 UTC (1230902544)
+[    6.498229] set_battery_data: invalid battid, palladium 1500 assumed batt_id 626b
+[    6.505554] read_ocv_trim: program rev reg is 0x58
+[    6.509460] read_ocv_trim: trim reg is 0x46
+[    6.513610] read_ocv_trim: trim delta is 3
+[    6.579559] pm8921_bms_probe: OK battery_capacity_at_boot=0 volt = 10998 ocv = 3755000
+[    6.587066] MSM_DCVS: msm_dcvs_register_core: msm_dcvs_register_core: scm register core fail handle = 1 ret = -22
+[    6.596710] Unable to register core for 0
+[    6.600708] msm_dcvs_gov: probe of msm_dcvs_gov failed with error -22
+[    6.607421] ALSA device list:
+[    6.610046]   #0: Maxim MAX64380 at usb-msm_ehci_host.0-1, high speed
+[    6.616485]   #1: apq8064-tabla-snd-card
+[    6.620788] Freeing init memory: 176K
+[    6.631286] SELinux: 512 avtab hash slots, 1473 rules.
+[    6.631835] SELinux: 512 avtab hash slots, 1473 rules.
+[    6.631866] SELinux:  1 users, 2 roles, 305 types, 1 bools, 1 sens, 1024 cats
+[    6.631866] SELinux:  84 classes, 1473 rules
+[    6.632812] SELinux:  Completing initialization.
+[    6.632843] SELinux:  Setting up existing superblocks.
+[    6.632873] SELinux: initialized (dev sysfs, type sysfs), uses genfs_contexts
+[    6.632873] SELinux: initialized (dev rootfs, type rootfs), uses genfs_contexts
+[    6.633056] SELinux: initialized (dev bdev, type bdev), not configured for labeling
+[    6.633056] SELinux: initialized (dev proc, type proc), uses genfs_contexts
+[    6.633087] SELinux: initialized (dev tmpfs, type tmpfs), uses transition SIDs
+[    6.633148] SELinux: initialized (dev debugfs, type debugfs), uses genfs_contexts
+[    6.649261] SELinux: initialized (dev sockfs, type sockfs), uses task SIDs
+[    6.649291] SELinux: initialized (dev pipefs, type pipefs), uses task SIDs
+[    6.649291] SELinux: initialized (dev anon_inodefs, type anon_inodefs), not configured for labeling
+[    6.649322] SELinux: initialized (dev devpts, type devpts), uses transition SIDs
+[    6.649353] SELinux: initialized (dev selinuxfs, type selinuxfs), uses genfs_contexts
+[    6.649536] SELinux: initialized (dev tmpfs, type tmpfs), uses transition SIDs
+[    6.649597] SELinux: initialized (dev sysfs, type sysfs), uses genfs_contexts
+[    6.917175] type=1403 audit(1230902544.920:2): policy loaded auid=4294967295 ses=4294967295
+[    6.924682] SELinux: Loaded policy from /sepolicy
+[    6.931854] type=1404 audit(1230902544.940:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295
+[   10.059753] msm_ehci_host msm_ehci_host.0: EHCI USB in low power mode
+[   10.069213] init: /init.qcom.rc: 602: invalid command '/system/bin/log'
+[   10.074981] init: /init.qcom.rc: 729: invalid command 'kill'
+[   10.080474] init: /init.qcom.rc: 731: invalid command 'kill'
+[   10.086090] init: /init.qcom.rc: 733: invalid command 'kill'
+[   10.091705] init: /init.qcom.rc: 735: invalid command 'kill'
+[   10.099609] init: init.target.rc: 197: user option requires a user id
+[   10.105010] init: init.target.rc: 203: user option requires a user id
+[   10.111785] init (1): /proc/1/oom_adj is deprecated, please use /proc/1/oom_score_adj instead.
+[   10.123596] init: invalid uid 'fm_radio'
+[   10.576080] SELinux: initialized (dev cgroup, type cgroup), uses genfs_contexts
+[   10.576599] SELinux: initialized (dev tmpfs, type tmpfs), uses transition SIDs
+[   10.579101] SELinux: initialized (dev tmpfs, type tmpfs), uses transition SIDs
+[   10.579315] SELinux: initialized (dev tmpfs, type tmpfs), uses transition SIDs
+[   10.656127] SELinux: initialized (dev cgroup, type cgroup), uses genfs_contexts
+[   10.669769] EXT4-fs (mmcblk0p12): mounted filesystem with ordered data mode. Opts: barrier=1
+[   10.677215] SELinux: initialized (dev mmcblk0p12, type ext4), uses xattr
+[   10.683715] EXT4-fs (mmcblk0p13): mounted filesystem with ordered data mode. Opts: nomblk_io_submit,errors=remount-ro
+[   10.693328] SELinux: initialized (dev mmcblk0p13, type ext4), uses xattr
+[   10.693695] ext4-dio-unwrit used greatest stack depth: 7000 bytes left
+[   10.766082] fs_mgr: Running /system/bin/e2fsck on /dev/block/platform/msm_sdcc.1/by-name/userdata
+[   10.814117] e2fsck used greatest stack depth: 5416 bytes left
+[   10.818878] e2fsck: e2fsck 1.41.14 (22-Dec-2010)
+[   10.823455] e2fsck: /dev/block/platform/msm_sdcc.1/by-name/userdata: clean, 889/131072 files, 71532/524288 blocks
+[   10.840087] EXT4-fs (mmcblk0p13): mounted filesystem with ordered data mode. Opts: barrier=1,noauto_da_alloc
+[   10.848937] SELinux: initialized (dev mmcblk0p13, type ext4), uses xattr
+[   10.855804] EXT4-fs (mmcblk0p15): mounted filesystem with ordered data mode. Opts: barrier=1
+[   10.863250] SELinux: initialized (dev mmcblk0p15, type ext4), uses xattr
+[   10.869140] EXT4-fs (mmcblk0p14): mounted filesystem with ordered data mode. Opts: barrier=1
+[   10.876556] SELinux: initialized (dev mmcblk0p14, type ext4), uses xattr
+[   10.888885] SELinux: initialized (dev mmcblk0p1, type vfat), uses genfs_contexts
+[   10.932189] init: failed to open '/sys/devices/soc0/soc_id'
+[   10.936859] init: failed to open '/sys/devices/soc0/platform_version'
+[   10.943237] init: failed to open '/sys/devices/soc0/hw_platform'
+[   10.949279] init: Detected MSM SOC ID=109 SOC VER=65536 BOARD TYPE=Surf
+[   11.206817] type=1400 audit(1230901200.130:4): avc:  denied  { entrypoint } for  pid=202 comm="init" path="/sbin/healthd" dev="rootfs" ino=4559 scontext=u:r:healthd:s0 tcontext=u:object_r:rootfs:s0 tclass=file
+[   11.217803] init: cannot find '/system/etc/install-recovery.sh', disabling 'flash_recovery'
+[   11.220001] init: cannot find '/system/bin/rf4ce', disabling 'rf4ce'
+[   11.240478] healthd: wakealarm_init: timerfd_create failed
+[   11.245330] healthd: No charger supplies found
+[   11.249481] healthd: BatteryStatusPath not found
+[   11.253967] healthd: BatteryHealthPath not found
+[   11.256011] gpio_request: gpio-186 (sysfs) status -16
+[   11.256011] export_store: status -16
+[   11.256164] gpio_request: gpio-207 (sysfs) status -16
+[   11.256164] export_store: status -16
+[   11.258575] healthd: BatteryPresentPath not found
+[   11.263244] healthd: BatteryCapacityPath not found
+[   11.268066] healthd: BatteryVoltagePath not found
+[   11.272705] healthd: BatteryTemperaturePath not found
+[   11.277770] healthd: BatteryTechnologyPath not found
+[   11.282714] binder: 202:202 transaction failed 29189, size 0-0
+[   11.289794] warning: `qrngd' uses 32-bit capabilities (legacy support in use)
+[   11.334411] init: property 'sys.powerctl' doesn't exist while expanding '${sys.powerctl}'
+[   11.347503] init: powerctl: cannot expand '${sys.powerctl}'
+[   11.353424] init: property 'sys.sysctl.extra_free_kbytes' doesn't exist while expanding '${sys.sysctl.extra_free_kbytes}'
+[   11.371582] init: cannot expand '${sys.sysctl.extra_free_kbytes}' while writing to '/proc/sys/vm/extra_free_kbytes'
+[   11.501953] QSEECOM: qseecom_release: data->released == false
+[   11.506774] QSEECOM: qseecom_release: Unsupported clnt_handle_type 4
+[   11.557342] msm_ehci_host msm_ehci_host.0: EHCI USB exited from low power mode
+[   11.565490] PCI: enabling device 0000:01:00.0 (0140 -> 0142)
+[   11.643524] wcnss_wlan triggered by userspace
+[   11.646911] gpio_request: gpio-64 (wcnss_gpios_5wire) status -16
+[   11.646911] WCNSS gpio_request 64 err -16
+[   11.650878] wcnss_wlan wcnss_wlan.0: WCNSS gpios config failed.
+[   11.727447] atl1c 0000:01:00.0: version 1.0.1.0-NAPI
+[   11.745697] enable_store: android_usb: already disabled
+[   11.766021] adb_open
+[   11.862548] SELinux: initialized (dev fuse, type fuse), uses genfs_contexts
+[   11.926116] android_work: android_work: did not send uevent (0 0   (null))
+[   11.975433] android_work: android_work: sent uevent USB_STATE=CONNECTED
+[   11.998718] android_usb gadget: high-speed config #1: android_usb
+[   12.003814] diag: USB connected
+[   12.058990] android_work: android_work: sent uevent USB_STATE=CONFIGURED
+[   12.114562] pil pil3: dsps: Brought out of reset
+[   12.620178] mdp4_overlay_mdp_perf_upd mdp clk is changed [1] from 0 to 177780000
+[   12.620239] mdp4_dtv_start: <ID=0 1920x1080 (88,44,148), (4,5,36) 148MHz>
+[   12.623504] dtv_on: tv_src_clk=148500kHz, pm_qos_rate=148500kHz, [0]
+[   12.624023] hdmi_msm hdmi_msm.1: HDMI cable connected hdmi_msm_power_on(1920x1080, 148500000)
+[   12.624114] Video format is : 16
+[   12.624176] hdmi_msm hdmi_msm.1: HDMI Audio: Enabled
+[   12.624328] hdmi_msm hdmi_msm.1: hdmi_msm_turn_on: hdmi_audio state switched to 1
+[   12.624359] hdmi_msm hdmi_msm.1: HDMI Core: Initialized
+[   12.624359] hdmi_msm hdmi_msm.1: power=ON DVI= OFF
+[   12.624359] mdp4_dtv_on:
+[   13.123748] SELinux: initialized (dev tmpfs, type tmpfs), uses transition SIDs
+[   17.030792] msm_ehci_host msm_ehci_host.0: EHCI USB in low power mode
+[   17.688720] msm_ehci_host msm_ehci_host.0: EHCI USB exited from low power mode
+[   20.491912] BatteryStats-Wr used greatest stack depth: 5408 bytes left
+[   21.547973] ADDRCONF(NETDEV_UP): eth0: link is not ready
+[   22.060760] msm_ehci_host msm_ehci_host.0: EHCI USB in low power mode
+[   22.248596] request_suspend_state: wakeup (3->0) at 22251639754 (2009-01-02 13:00:10.723930636 UTC)
+[   22.330657] lowmem_shrink: convert oom_adj to oom_score_adj:
+[   22.335296] oom_adj 0 => oom_score_adj 0
+[   22.339202] oom_adj 1 => oom_score_adj 58
+[   22.343170] oom_adj 2 => oom_score_adj 117
+[   22.347290] oom_adj 3 => oom_score_adj 176
+[   22.351348] oom_adj 9 => oom_score_adj 529
+[   22.355407] oom_adj 15 => oom_score_adj 1000
+[   22.738555] acc_open
+[   22.739715] acc_release
+[   22.920318] Thread-55 used greatest stack depth: 5248 bytes left
+[   23.340881] msm_ehci_host msm_ehci_host.0: EHCI USB exited from low power mode
+[   23.682098] pil pil4: gss: Brought out of reset
+[   23.686004] Notify: smsm init
+[   24.053039] diag: proc 0, msg mask update fail -12, tried 419
+[   24.753540] type=1400 audit(1230901213.222:5): avc:  denied  { getattr } for  pid=1115 comm="ps" path="/proc/202" dev="proc" ino=7284 scontext=u:r:untrusted_app:s0 tcontext=u:r:healthd:s0 tclass=dir
+[   24.782043] type=1400 audit(1230901213.252:6): avc:  denied  { search } for  pid=1115 comm="ps" name="202" dev="proc" ino=7284 scontext=u:r:untrusted_app:s0 tcontext=u:r:healthd:s0 tclass=dir
+[   24.801940] type=1400 audit(1230901213.272:7): avc:  denied  { read } for  pid=1115 comm="ps" name="cmdline" dev="proc" ino=8066 scontext=u:r:untrusted_app:s0 tcontext=u:r:healthd:s0 tclass=file
+[   24.819671] type=1400 audit(1230901213.292:8): avc:  denied  { open } for  pid=1115 comm="ps" name="cmdline" dev="proc" ino=8066 scontext=u:r:untrusted_app:s0 tcontext=u:r:healthd:s0 tclass=file
+[   24.865478] type=1400 audit(1230901213.322:9): avc:  denied  { getattr } for  pid=1115 comm="ps" path="/proc/345" dev="proc" ino=8278 scontext=u:r:untrusted_app:s0 tcontext=u:r:adbd:s0 tclass=dir
+[   24.881988] type=1400 audit(1230901213.352:10): avc:  denied  { search } for  pid=1115 comm="ps" name="345" dev="proc" ino=8278 scontext=u:r:untrusted_app:s0 tcontext=u:r:adbd:s0 tclass=dir
+[   24.899810] type=1400 audit(1230901213.372:11): avc:  denied  { read } for  pid=1115 comm="ps" name="cmdline" dev="proc" ino=8117 scontext=u:r:untrusted_app:s0 tcontext=u:r:adbd:s0 tclass=file
+[   24.916931] type=1400 audit(1230901213.382:12): avc:  denied  { open } for  pid=1115 comm="ps" name="cmdline" dev="proc" ino=8117 scontext=u:r:untrusted_app:s0 tcontext=u:r:adbd:s0 tclass=file
+[   24.944274] type=1400 audit(1230901213.402:13): avc:  denied  { getattr } for  pid=1115 comm="ps" path="/proc/722" dev="proc" ino=7052 scontext=u:r:untrusted_app:s0 tcontext=u:r:system:s0 tclass=dir
+[   24.961334] type=1400 audit(1230901213.422:14): avc:  denied  { search } for  pid=1115 comm="ps" name="722" dev="proc" ino=7052 scontext=u:r:untrusted_app:s0 tcontext=u:r:system:s0 tclass=dir
+[   28.070800] msm_ehci_host msm_ehci_host.0: EHCI USB in low power mode
+[   29.462677] msm_vidc_dec: Inside vid_dec_open()
+[   29.466033] 
+[   29.466033] res_trk_download_firmware(): Request firmware download
+[   29.488983] 
+[   29.488983] VIDC: vidc_freq = 266670000, req_perf_lvl = 244801, set_perf_lvl = 244801
+[   29.517303] fw_version 8:30:2013
+[   29.584045] msm_thermal: Core control disabled
+[   29.696716] init: sys_prop: permission denied uid:1003  name:service.bootanim.exit
+[   29.703338] msm_thermal: Core control enabled
+[   29.735992] BootAnimation used greatest stack depth: 5160 bytes left
+[   29.748962] 
+[   29.748962] VIDC: vidc_freq = 133330000, req_perf_lvl = 108000, set_perf_lvl = 108000
+[   29.769134] profile 0 level 25 progressive 1
+[   29.772216] 
+[   29.772216] VIDC: vidc_freq = 133330000, req_perf_lvl = 108000, set_perf_lvl = 108000
+[   29.793548] mpd msm_mpd_attr_slack_time_max_us_store: Error -22 returned when setting algo param slack_time_max_us to 45000
+[   29.804748] mpd msm_mpd_attr_slack_time_min_us_store: Error -22 returned when setting algo param slack_time_min_us to 15000
+[   29.817260] mpd msm_mpd_attr_em_win_size_min_us_store: Error -22 returned when setting algo param em_win_size_min_us to 100000
+[   29.828918] mpd msm_mpd_attr_em_win_size_max_us_store: Error -22 returned when setting algo param em_win_size_max_us to 1000000
+[   29.841125] mpd msm_mpd_attr_online_util_pct_min_store: Error -22 returned when setting algo param online_util_pct_min to 3
+[   29.851684] mpd msm_mpd_attr_online_util_pct_max_store: Error -22 returned when setting algo param online_util_pct_max to 25
+[   29.862884] mpd msm_mpd_attr_em_max_util_pct_store: Error -22 returned when setting algo param em_max_util_pct to 97
+[   29.873474] mpd msm_mpd_attr_mp_em_rounding_point_min_store: Error -22 returned when setting algo param mp_em_rounding_point_min to 10
+[   29.885467] mpd msm_mpd_attr_mp_em_rounding_point_max_store: Error -22 returned when setting algo param mp_em_rounding_point_max to 85
+[   29.908691] 
+[   29.908691] VIDC: vidc_freq = 133330000, req_perf_lvl = 108000, set_perf_lvl = 108000
+[   30.002624] gpio_request: gpio-207 (sysfs) status -16
+[   30.002624] export_store: status -16
+[   30.138580] gpio_request: gpio-56 (sysfs) status -16
+[   30.138610] export_store: status -16
+[   30.308013] msm_thermal: enabled = 0
+[   30.737945] 
+[   30.737945] VIDC: vidc_freq = 48000000, req_perf_lvl = 37900, set_perf_lvl = 37900
+[   30.757232] msm_vidc_dec: Inside vid_dec_release()
+[   30.781585] msm_vidc_dec: Return from vid_dec_release()

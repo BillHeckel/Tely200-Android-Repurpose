@@ -1,0 +1,93 @@
+diff --git a/arch/arm/mach-msm/board-8064.c b/arch/arm/mach-msm/board-8064.c
+index 731738cd255c7d36c5ed7e97a8ddc7b7fe59e5b9..a6b601cfa9c0b964921531aabe58f9302bcda81c 100644
+--- a/arch/arm/mach-msm/board-8064.c
++++ b/arch/arm/mach-msm/board-8064.c
+@@ -3280,53 +3280,6 @@ static void __init apq8064ab_update_retention_spm(void)
+ 	}
+ }
+ 
+-#ifdef CONFIG_MACH_APQ8064_IFC64B0
+-/* Diagnostic RAM build only. PM8921 is not available at kernel entry.
+- * Synchronous pulses: even a rapid transition cannot skip a group.
+- * The output starts and finishes low, matching the original board code.
+- */
+-#define TELY_LED PM8921_GPIO_PM_TO_SYS(18)
+-static bool tely_led_owned __initdata;
+-
+-static void __init tely_mark(unsigned int stage)
+-{
+-	unsigned int i;
+-	int rc;
+-
+-	if (!machine_is_tely200())
+-		return;
+-	if (!tely_led_owned) {
+-		rc = gpio_request_one(TELY_LED, GPIOF_OUT_INIT_LOW,
+-				      "IFC64B0CAM_LED#");
+-		if (rc) {
+-			pr_err("Tely LED: stage %u request failed %d\n", stage, rc);
+-			return;
+-		}
+-		tely_led_owned = true;
+-	}
+-	pr_info("Tely LED: stage %u\n", stage);
+-	for (i = 0; i < stage; i++) {
+-		gpio_set_value_cansleep(TELY_LED, 1);
+-		msleep(180);
+-		gpio_set_value_cansleep(TELY_LED, 0);
+-		if (i + 1 < stage)
+-			msleep(180);
+-	}
+-	msleep(750);
+-}
+-
+-static int __init tely_led_late(void)
+-{
+-	tely_mark(4);
+-	if (tely_led_owned && gpio_export(TELY_LED, true))
+-		pr_warn("Tely LED: sysfs export failed\n");
+-	return 0;
+-}
+-late_initcall_sync(tely_led_late);
+-#else
+-static inline void tely_mark(unsigned int stage) { }
+-#endif
+-
+ static void __init apq8064_common_init(void)
+ {
+ 	u32 platform_version = socinfo_get_platform_version();
+@@ -3414,7 +3367,6 @@ static void __init apq8064_common_init(void)
+ 		}
+ 	}
+ 	apq8064_pm8xxx_gpio_mpp_init();
+-	tely_mark(1);
+ 	apq8064_init_mmc();
+ 
+ 	if (machine_is_apq8064_mtp()) {
+@@ -3494,7 +3446,9 @@ static struct platform_device tely200_keys_pdev = {
+ 	},
+ };
+ 
+-/* Same labels and initial levels as the stock kernel */
++/* Leave PM8921 GPIO 18 at its board default for Android to request.
++ * Do not claim it here or delay boot to pulse the camera LED.
++ */
+ static struct gpio tely200_gpios[] __initdata = {
+ 	{ 59, GPIOF_IN, "USBCAM_OCP_FLAG" },
+ 	{ PM8921_GPIO_PM_TO_SYS(5), GPIOF_OUT_INIT_LOW, "USBCAM_PWR_EN" },
+@@ -3531,7 +3485,6 @@ static void __init apq8064_cdp_init(void)
+ 		SOCINFO_VERSION_MINOR(socinfo_get_platform_version()) == 1)
+ 			cyttsp_pdata.sleep_gpio = CYTTSP_TS_GPIO_SLEEP_ALT;
+ 	apq8064_common_init();
+-	tely_mark(2);
+ 	if (machine_is_mpq8064_cdp() || machine_is_mpq8064_hrd() ||
+ 		machine_is_mpq8064_dtv()) {
+ 		enable_avc_i2c_bus();
+@@ -3618,7 +3571,6 @@ static void __init apq8064_cdp_init(void)
+ 	/* GPIO 87 isn't an LED on the Tely 200 */
+ 	if (machine_is_tely200()) {
+ 		apq8064_tely200_init();
+-		tely_mark(3);
+ 		return;
+ 	}
+ 	/*gpio 87 controlling LED D7 */

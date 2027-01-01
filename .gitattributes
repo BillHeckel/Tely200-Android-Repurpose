@@ -1,2 +1,23 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Windows scripts need Windows line endings
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+
+# Never change patches or the license text
+*.patch -text
+COPYING -text
+
+# Compiled programs and media
+kernel/prebuilt/* binary
+tools/camera/tely-grab binary
+tools/camera/tely-uvc binary
+tools/audio/tely-sound binary
+tools/audio/tely-audio binary
+tools/diagnostics/audio-crossover/tely-cross binary
+tools/diagnostics/h264-stages/tely-step binary
+*.bin binary
+*.wav binary
+*.jpg binary

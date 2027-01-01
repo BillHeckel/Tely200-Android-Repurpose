@@ -1,0 +1,53 @@
+Tely 200 | MAX64380 mode inventory v1 | advertised, not captured
+/dev/video0  h2c_tc358743xbg 4-001e
+  parent=../../../4-000f
+/dev/video1  h2c_tc358743xbg 4-001e
+/dev/video2  MAX64380
+  parent=../../../1-1:1.0
+  driver=uvcvideo card=MAX64380 bus=usb-msm_ehci_host.0-1
+  streaming supported
+  CAPTURE
+  H264  H.264 [compressed]
+    1280x720  fps: 1 to 60
+    
+  sizes errno=22 (unsupported or no entries)
+/dev/video3  MAX64380
+  parent=../../../1-1:1.2
+  driver=uvcvideo card=MAX64380 bus=usb-msm_ehci_host.0-1
+  streaming supported
+  CAPTURE
+  YUYV  YUV 4:2:2 (YUYV)
+    640x480  fps: 1 to 60
+    160x90  fps: 1 to 60
+    160x120  fps: 1 to 60
+    176x128  fps: 1 to 60
+    320x192  fps: 1 to 60
+    320x240  fps: 1 to 60
+    432x240  fps: 1 to 60
+    624x352  fps: 1 to 60
+    1280x720  fps: 10
+  NV12  YUV 4:2:0 (NV12)
+    160x120  fps: 1 to 60
+    320x240  fps: 1 to 60
+    432x240  fps: 1 to 60
+    624x352  fps: 1 to 60
+    640x480  fps: 1 to 60
+    1280x720  fps: 1 to 60
+  MJPG  MJPEG [compressed]
+    640x480  fps: 1 to 60
+    176x128  fps: 1 to 60
+    320x192  fps: 1 to 60
+    320x240  fps: 1 to 60
+    432x240  fps: 1 to 60
+    624x352  fps: 1 to 60
+    960x720  fps: 1 to 60
+    1280x720  fps: 1 to 60
+  H264  H.264 [compressed]
+    1280x720  fps: 1 to 60
+    
+  sizes errno=22 (unsupported or no entries)
+/dev/video38  
+/dev/video39  
+/dev/video100  msm_cam_server
+  parent=../../../msm_cam_server.0
+MAX64380 nodes found: 2
